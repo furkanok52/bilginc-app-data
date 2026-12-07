@@ -1,8 +1,8 @@
 # Bilginç — Gizlilik Politikası (Privacy Policy)
 
-**Son Güncelleme:** 7 Aralık 2026  
+**Son Güncelleme:** 25 Kasım 2026  
 **Uygulama Adı:** Bilginç (iOS & Android)  
-**Geliştirici:** Furkan Okuyan (`com.furkanok.bilginc`)  
+**Geliştirici:** Furkan Ok (`com.furkanok.bilginc`)  
 **Destek & Veri İletişim E-postası:** [furkanokuyan5234@gmail.com](mailto:furkanokuyan5234@gmail.com)
 
 Bilginç ("Uygulama"), kullanıcılarının gizliliğine ve veri güvenliğine en üst düzeyde önem verir. Bu Gizlilik Politikası; Uygulamayı Türkiye, Avrupa Ekonomik Alanı (AEA / GDPR), Birleşik Krallık (UK) ve diğer bölgelerde kullandığınızda hangi verilerin işlendiğini, nasıl korunduğunu ve haklarınızı açıklar.
@@ -33,7 +33,7 @@ Kullanıcılarımız verileri üzerinde tam kontrole sahiptir:
 
 ## 4. Reklamlar, Avrupa (GDPR / UMP) Rıza Yönetimi ve Üçüncü Taraf Hizmetler
 
-- **Google AdMob:** Uygulama, ücretsiz sunulabilmesi amacıyla Google AdMob altyapısı üzerinden kişiselleştirilmemiş (`requestNonPersonalizedAdsOnly: true`) isteğe bağlı ödüllü reklamlar ve seyrek geçiş reklamları gösterebilir. AdMob; reklam sunumu, sıklık sınırlandırması, temel performans ölçümü ve sahtekarlığı önleme amacıyla cihaz/uygulama etkileşim verilerini ve yaklaşık ağ bilgilerini işleyebilir. iOS cihazlarda kullanıcılar diğer uygulamalar veya web siteleri üzerinden takip edilmez. Detaylar için [Google Gizlilik ve Şartlar](https://policies.google.com/technologies/ads) sayfasını inceleyebilirsiniz.
+- **Google AdMob:** Uygulama, ücretsiz sunulabilmesi amacıyla Google AdMob altyapısı üzerinden kişiselleştirilmemiş (`requestNonPersonalizedAdsOnly: true`) isteğe bağlı ödüllü reklamlar ve seyrek geçiş reklamları gösterebilir. AdMob; reklam sunumu, sıklık sınırlandırması ve sahtekarlığı önleme amacıyla cihaz reklam kimliğini (Android Advertising ID vb.) ve yaklaşık ağ bilgilerini işleyebilir. Detaylar için [Google Gizlilik ve Şartlar](https://policies.google.com/technologies/ads) sayfasını inceleyebilirsiniz.
 - **Avrupa Ekonomik Alanı (AEA / GDPR) ve Birleşik Krallık Kullanıcıları:** Avrupa Birliği, AEA ve Birleşik Krallık bölgelerindeki kullanıcılara reklam gösterilmeden önce Google User Messaging Platform (**UMP**) üzerinden resmi rıza (consent) formu sunulur. Kullanıcılar tercihlerini diledikleri zaman **Ayarlar -> Reklam ve Çerez Tercihleri (GDPR)** menüsünden görüntüleyebilir veya geri çekebilir.
 - **Bildirimler:** Günlük "Günün İddiası" hatırlatıcı bildirimleri tamamen cihaz içinde yerel olarak planlanır ve istediğiniz an Ayarlar menüsünden kapatılabilir.
 - **İçerik Güncellemeleri:** Yeni eklenen bilgi kartları ve görseller anonim olarak GitHub / jsDelivr içerik sunucuları üzerinden indirilir.
